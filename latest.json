@@ -1,1 +1,1 @@
-{"build": 20, "file": "ArionTweaks-20.exe", "sha256": "1723fb3eae3cfec87e3e73ec1021916d127eaaaaac76adcb9d969ded9e9888fd", "notes": "Now called V1. Timed keys start counting when they're first used."}
+{"build": 21, "file": "ArionTweaks-21.exe", "sha256": "899a9a8aad8508d4d7f86d6d00f634574504fa5c4d8baac1bae3a3cf587cc9c8", "notes": "V1.1: finds your key inside a whole message, and says what's wrong when a key doesn't work."}
